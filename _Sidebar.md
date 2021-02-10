@@ -2,15 +2,14 @@
 * Modelo conceptual Daniel
 * Modelo conceptual Sergio
 * Modelo conceptual unificado
-
 -------------------
 #### Historias de usuario
 * Historias de usuario Daniel
 * Historias de usuario Sergio
 * Listado de historias de usuario
---------------------
+-------------------
 #### Diseño
 * Diseño UML de la solución
---------------------
+-------------------
 #### Glosario
 * Glosario 
